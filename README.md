@@ -1,5 +1,7 @@
 # The Chosen Speciality Coffee: concept website
 
+**Live demo:** https://4pfanas.github.io/the-chosen/
+
 A bilingual (English / Arabic) concept website proposal for **The Chosen Speciality Coffee**, a speciality café in Muwaileh Commercial, Sharjah. Dark, calm and editorial, with a cobalt-blue accent taken from the café's cups.
 
 ![Hero section](docs/screenshots/01-hero.jpg)
